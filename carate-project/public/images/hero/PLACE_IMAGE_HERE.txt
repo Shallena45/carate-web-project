@@ -1,0 +1,15 @@
+📸 SAVE YOUR PEARL NECKLACE IMAGE HERE
+
+File name: hero-jewelry.jpg
+
+Full path where you need to save the image:
+C:\Users\shall\OneDrive\Desktop\Uni shit\Web\Web Project\carate-project\public\images\hero\hero-jewelry.jpg
+
+Steps:
+1. Save the pearl necklace image you shared
+2. Rename it to: hero-jewelry.jpg
+3. Place it in this folder (where this text file is)
+4. Delete this text file
+5. Update Home.jsx to use: src="/images/hero/hero-jewelry.jpg"
+
+The image will then appear on your website!
